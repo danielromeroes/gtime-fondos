@@ -1,9 +1,25 @@
 {
   "version": "invierno-2026",
   "fondos": [
-    { "url": "https://raw.githubusercontent.com/danielromeroes/gtime-fondos/main/invierno-2026/f1.jpg", "titulo": "Sauce junto al lago" },
-    { "url": "https://raw.githubusercontent.com/danielromeroes/gtime-fondos/main/invierno-2026/f2.jpg", "titulo": "Mujer del clavel" },
-    { "url": "https://raw.githubusercontent.com/danielromeroes/gtime-fondos/main/invierno-2026/f3.jpg", "titulo": "Agua" },
-    { "url": "https://raw.githubusercontent.com/danielromeroes/gtime-fondos/main/invierno-2026/f4.jpg", "titulo": "Fieras y flores" }
+    {
+      "url": "https://raw.githubusercontent.com/danielromeroes/gtime-fondos/main/invierno-2026/f1.jpg",
+      "titulo": "Sauce junto al lago"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/danielromeroes/gtime-fondos/main/invierno-2026/f2.jpg",
+      "titulo": "Mujer del clavel"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/danielromeroes/gtime-fondos/main/invierno-2026/f3.jpg",
+      "titulo": "Agua"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/danielromeroes/gtime-fondos/main/invierno-2026/f4.jpg",
+      "titulo": "Fieras y flores"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/danielromeroes/gtime-fondos/main/invierno-2026/f5.jpg",
+      "titulo": "Vía Láctea"
+    }
   ]
 }
